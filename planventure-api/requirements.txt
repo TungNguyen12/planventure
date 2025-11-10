@@ -1,5 +1,43 @@
-# Core dependencies
-flask==2.3.3
-flask-sqlalchemy==3.1.1
-flask-cors==4.0.0
+# Core dependencies 
+
+# Web framework
+Flask==2.3.3
+
+# CORS support for cross-origin requests
+Flask-Cors==4.0.0
+
+# SQLAlchemy integration with Flask
+Flask-SQLAlchemy==3.0.5
+
+# JWT authentication for Flask
+Flask-JWT-Extended==4.5.2
+
+# Environment variable management
 python-dotenv==1.0.0
+
+# ORM for database operations
+SQLAlchemy==2.0.20
+
+# WSGI utility library for Flask
+Werkzeug==2.3.7
+
+# JSON Web Token implementation
+PyJWT==2.8.0
+
+# Password hashing
+bcrypt==4.0.1
+
+# Email validation
+email-validator==2.0.0.post2
+
+# Object serialization/deserialization
+marshmallow==3.20.1
+
+# Database migration tool for Flask
+Flask-Migrate==4.0.4
+
+# Database migration management
+alembic==1.11.3
+
+# PostgreSQL adapter for Python
+psycopg2-binary==2.9.7
